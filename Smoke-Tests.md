@@ -1,0 +1,1 @@
+The subpages have instructions on how to smoke-test the Remote Development extensions before a release.
