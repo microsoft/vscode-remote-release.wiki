@@ -1,0 +1,1 @@
+Instructions on how to smoke-test the Remote Containers extension before a release.
