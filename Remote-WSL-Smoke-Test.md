@@ -1,10 +1,5 @@
 This page describes the Remote WSL Code Smoke test: a manual test suite that we execute before we release a Remote WSL version to the public.
-
-## Setup
-
-- check out the version from https://github.com/microsoft/vscode-remote-wsl that you plan to publish
-- run `vsce package` and install the generated VSIX in VS Code
-
+ 
 ## Install
 
 - close all VS Code WSL windows
