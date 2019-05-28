@@ -30,6 +30,7 @@ require('http')
 - Run the `Reopen Folder in Container` command.
 - Pick `Node.js & Mongo DB`.
 - Wait for containers to start and Code to connect to one.
+- Verify the ESLint extension is installed.
 - Add `RUN touch /foobar` to the end of the `Dockerfile`.
 - Reload window, check it reconnects to the container and `/foobar` does *not* exist.
 - Run the `Rebuild Container` command, check it reconnects to a container and `/foobar` *does* exist.
