@@ -81,3 +81,35 @@ We might want to have some conventions about when a view should be contributed t
   * Remote extensions can contribute Connection Details by checking `remoteName` and `remoteConnectionState`
   * Remote extensions can contribute Targets only for `remoteName` they own
 
+
+## Icons, states and actions
+
+To ensure a consistent experience across tree views contributed by different Remote extension, we may want to use the same set of icons and actions when appropriate. Icons/states/actions used in SSH Explorer now are 
+
+*Host*
+
+| VM Status | Tooltip | Icon |
+|-----|---------------|------|
+| Running | VM is running |  <img width="20" alt="image" src="https://user-images.githubusercontent.com/876920/63071615-d8bb2b80-bed4-11e9-9979-c88585bc941d.png"> vm-running.svg |
+| Active | VM is active  |  <img width="23" alt="image" src="https://user-images.githubusercontent.com/876920/63071570-add0d780-bed4-11e9-85c8-8e68cd2bc509.png">  vm-active.svg |
+| Starting | VM is starting |  <img width="20" alt="image" src="https://user-images.githubusercontent.com/876920/63071615-d8bb2b80-bed4-11e9-9979-c88585bc941d.png"> vm-running.svg |
+| Stopping | VM is stopping |  <img width="20" alt="image" src="https://user-images.githubusercontent.com/876920/63071615-d8bb2b80-bed4-11e9-9979-c88585bc941d.png"> vm-running.svg | 
+| Stopped | VM was stopped |  <img width="20" alt="image" src="https://user-images.githubusercontent.com/876920/63071615-d8bb2b80-bed4-11e9-9979-c88585bc941d.png"> vm-running.svg |
+| Default | | <img width="22" alt="image" src="https://user-images.githubusercontent.com/876920/63071702-40717680-bed5-11e9-980c-0ffe848dd5ef.png"> vm-default.svg | 
+
+*Folder*
+
+| Status | Tooltip | Icon |
+|-----|------|------|
+| Active | `{folder} on {host}`| <img width="21" alt="image" src="https://user-images.githubusercontent.com/876920/63071813-9cd49600-bed5-11e9-9909-c400a8d38512.png"> folder-active.svg |
+| Default | `{folder} on {host}` | <img width="21" alt="image" src="https://user-images.githubusercontent.com/876920/63071836-be358200-bed5-11e9-8e2c-edd162441896.png"> folder.svg |
+
+*Actions*
+
+| Action Title | Icon |
+|-----|------|
+| Start VM | <img width="17" alt="image" src="https://user-images.githubusercontent.com/876920/63072083-cc37d280-bed6-11e9-9265-418dcd61eaf6.png"> vm-start.svg |
+| Stop VM | <img width="22" alt="image" src="https://user-images.githubusercontent.com/876920/63072116-f12c4580-bed6-11e9-82ad-bdf634047560.png"> vm-stop.svg (currently missing) |
+| Connect to Host in New Window | <img width="22" alt="image" src="https://user-images.githubusercontent.com/876920/63072019-8e3aae80-bed6-11e9-8a6e-32fbdaaf1c97.png"> new-window.svg | 
+| Open on SSH Host in New Window | <img width="20" alt="image" src="https://user-images.githubusercontent.com/876920/63072053-add1d700-bed6-11e9-9d8c-ed6084d9faff.png"> reopen-folder.svg |
+| Remove From Recent List | <img width="18" alt="image" src="https://user-images.githubusercontent.com/876920/63071996-69463b80-bed6-11e9-8717-9bf7dcdaf8d7.png"> remove.svg |
