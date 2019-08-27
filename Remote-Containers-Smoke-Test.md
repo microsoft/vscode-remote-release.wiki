@@ -38,6 +38,6 @@ require('http')
 ### Attach to Container
 - Open empty local window.
 - Install Docker extension.
-- Run `docker run -d debian sleep infinity` form the terminal.
+- Run `docker run -d debian sleep infinity` from the terminal.
 - In the Docker viewlet right-click the `debian` container and run `Attach Visual Studio Code`.
 - In the new window open some folder in the container and check the window reconnects to the container with that folder open.
