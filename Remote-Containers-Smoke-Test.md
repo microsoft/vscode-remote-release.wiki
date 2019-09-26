@@ -41,3 +41,9 @@ require('http')
 - Run `docker run -d debian sleep infinity` from the terminal.
 - In the Docker viewlet right-click the `debian` container and run `Attach Visual Studio Code`.
 - In the new window open some folder in the container and check the window reconnects to the container with that folder open.
+- Close remote connection.
+- Attach again to the same container and verify it opens on the same folder as before.
+
+### Open Repository in Container
+- Run `Open Repository in Container...`
+- Verify the container comes up with the repository cloned and the Node modules installed.
