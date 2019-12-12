@@ -15,3 +15,4 @@ docker run -d alpine /bin/sh -c 'while sleep 1; do :; done'
 - Check that you can connect to each of the containers from the Remote Explorer.
 	- Check which platform you are on by running `uname -m` from the integrated terminal. (Expect: `x86_64`, `armv7l` and `aarch64`)
 	- Alpine Linux runs on `x86_64`, check `cat /etc/os-release` shows Alpine as the distro.
+- Use the Remote Explorer to remove the containers. (Note that the current window's container cannot be removed, use a new window instead.)
