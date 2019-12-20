@@ -1,6 +1,6 @@
-# The Visual Studio Code Remote Roadmap 2020
+# The Visual Studio Code Remote Roadmap 2020 - DRAFT
 
-This is the Roadmap for the VS Code Remote extensions. This page complements the [VS Code roadmap](https://github.com/Microsoft/vscode/wiki/Roadmap).
+This is the Roadmap for the VS Code Remote extensions. This page complements the [VS Code roadmap 2020](https://github.com/Microsoft/vscode/wiki/Roadmap).
 
 Legend of annotations:
 
