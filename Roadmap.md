@@ -20,7 +20,7 @@ Legend of annotations:
 ## SSH
 
 - :runner: Support servers running on macOS and Windows
-- Investigate improved offline experience **(@chuxel suggested add - high emotion)**
+- Investigate improved offline experience
 - Investigate how to best support using dev containers on your SSH remote
 
 ## WSL
@@ -36,7 +36,7 @@ Legend of annotations:
 - Simplify adding an extension installed in the container to the `devcontainer.json` file.
 - Support to launch a Remote - Container window from the CLI
 - Improve the experience when iterating on a `Dockerfile` or a `devcontainer.json`.
-- Augment `devcontainer.json` format to eliminate scenario blockers, e.g. `buildArgs`)**`
+- Augment `devcontainer.json` format to eliminate scenario blockers, e.g. `buildArgs`
 - :runner: Improve performance of opening new containers with pre-built images
 
 ## Explorations
