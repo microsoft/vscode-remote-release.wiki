@@ -45,5 +45,5 @@ This page describes the Remote WSL Code Smoke test: a manual test suite that we 
 
 ## Open File and Recent history
 
-- use 'Open...'/'Open File...' to open a file in WSL. Verify that the custom file picker shows up a and lets you navigate the WSL file system
+- use `Open...'/'Open File...` to open a file in WSL. Verify that the custom file picker shows up a and lets you navigate the WSL file system
 - check the Recent history that the opened file appears
