@@ -16,3 +16,11 @@ docker run -d alpine /bin/sh -c 'while sleep 1; do :; done'
 	- Check which platform you are on by running `uname -m` from the integrated terminal. (Expect: `x86_64`, `armv7l` and `aarch64`)
 	- Alpine Linux runs on `x86_64`, check `cat /etc/os-release` shows Alpine as the distro.
 - Use the Remote Explorer to remove the containers. (Note that the current window's container cannot be removed, use a new window instead.)
+
+### Windows
+
+Use the Remote-SSH extension to connect to a Windows remote. You can use the test VM from [this issue](https://github.com/microsoft/vscode-internalbacklog/issues/700).
+
+### macOS
+
+Use the Remote-SSH extension to connect to a macOS remote (connecting to `localhost` is ok). To start the SSH server, you just have to enable Remote Login as described [here](https://osxdaily.com/2011/09/30/remote-login-ssh-server-mac-os-x/).
