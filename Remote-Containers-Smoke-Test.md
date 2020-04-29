@@ -19,7 +19,7 @@ require('http')
 ```
 - Check IntelliSense and hovers work.
 - Place a breakpoint and F5.
-- Run the `Forward Port from Container...` command to forward the port and open the browser on it.
+- Forward the port from the Remote Explorer and open the browser on it.
 - Check breakpoint is hit.
 - Add `RUN touch /foobar` to the end of the `Dockerfile`.
 - Reload window, check it reconnects to the container and `/foobar` does *not* exist.
