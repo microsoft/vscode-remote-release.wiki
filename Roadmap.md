@@ -19,7 +19,7 @@ Legend of annotations:
 
 ## SSH
 
-- :runner: Support servers running on macOS and Windows
+- ✔️ Support servers running on macOS and Windows
 - Investigate improved offline experience
 - Investigate how to best support using dev containers on your SSH remote
 
