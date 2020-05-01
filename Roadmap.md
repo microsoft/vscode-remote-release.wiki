@@ -35,7 +35,7 @@ Legend of annotations:
 - Investigate running in a container without any `devcontainer.json` file.
 - ✔️ Simplify adding an extension installed in the container to the `devcontainer.json` file.
 - Support to launch a Remote - Container window from the CLI
-- :runner: Improve the experience when iterating on a `Dockerfile` or a `devcontainer.json`.
+- ✔️ Improve the experience when iterating on a `Dockerfile` or a `devcontainer.json`.
 - ✔️ Augment `devcontainer.json` format to eliminate scenario blockers, e.g. `buildArgs`
 - :runner: Improve performance of opening new containers with pre-built images
 
