@@ -31,14 +31,14 @@ Legend of annotations:
 
 ## Containers
 
-- Support for sharing of 'dotfiles'.
+- ✔️ Support for sharing of 'dotfiles'.
 - Investigate running in a container without any `devcontainer.json` file.
-- Simplify adding an extension installed in the container to the `devcontainer.json` file.
+- ✔️ Simplify adding an extension installed in the container to the `devcontainer.json` file.
 - Support to launch a Remote - Container window from the CLI
-- Improve the experience when iterating on a `Dockerfile` or a `devcontainer.json`.
-- Augment `devcontainer.json` format to eliminate scenario blockers, e.g. `buildArgs`
+- :runner: Improve the experience when iterating on a `Dockerfile` or a `devcontainer.json`.
+- ✔️ Augment `devcontainer.json` format to eliminate scenario blockers, e.g. `buildArgs`
 - :runner: Improve performance of opening new containers with pre-built images
 
 ## Explorations
 
-- VS Code Remote support for Kubernetes
+- :runner: VS Code Remote support for Kubernetes
