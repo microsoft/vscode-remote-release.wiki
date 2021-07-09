@@ -25,7 +25,10 @@ docker run -d alpine /bin/sh -c 'while sleep 1; do :; done'
 
 ### Windows
 
-Use the Remote-SSH extension to connect from any client platform to a Windows remote. You can use the test VM from [this issue](https://github.com/microsoft/vscode-internalbacklog/issues/700).
+Use the Remote-SSH extension to connect from any client platform to a Windows remote. Some ways to do this:
+
+- You can use the test VM from [this issue](https://github.com/microsoft/vscode-internalbacklog/issues/700).
+- Connect to localhost on your own Windows machine. You'll need to start the OpenSSH SSH Server service and the OpenSSH Authentication Agent service.
 
 ### macOS
 
