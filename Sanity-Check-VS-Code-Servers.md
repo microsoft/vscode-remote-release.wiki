@@ -10,7 +10,8 @@ docker run --rm --privileged hypriot/qemu-register
 docker run -d ubuntu sleep infinity
 docker run -d arm32v7/ubuntu /bin/sh -c 'apt update && apt install -y libatomic1 && sleep infinity'
 docker run -d arm64v8/ubuntu sleep infinity
-docker run -d alpine /bin/sh -c 'while sleep 1; do :; done'
+docker run -d alpine sleep infinity
+docker run -d arm64v8/alpine sleep infinity
 ```
 
 - Check that you can connect to each of the containers from the Remote Explorer.
