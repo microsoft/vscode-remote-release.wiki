@@ -1,10 +1,10 @@
 ### Linux Platforms
 
-This is using the Remote-Containers extension and assumes Docker is installed.
+Note that you only need to use VS Code with the Remote-Containers extension and Docker to verify the servers. You do not need to manually install or run qemu or the server bits.
 
-- Install VS Code at the exact version (commit) that needs sanity checking.
-- Install the Remote-Containers extension.
-- Register the QEMU hardware emulator and start 4 kinds containers with the following commands:
+1. Install VS Code at the exact version (commit) that needs sanity checking.
+2. Install the Remote-Containers extension.
+3. Run the following commands. They register the QEMU hardware emulator and start 4 kinds of containers:
 ```
 docker run --rm --privileged hypriot/qemu-register
 docker run -d ubuntu sleep infinity
@@ -14,10 +14,10 @@ docker run -d alpine sleep infinity
 docker run -d arm64v8/alpine sleep infinity
 ```
 
-- Check that you can connect to each of the containers from the Remote Explorer.
+4. Check that you can connect to each of the containers from the Remote Explorer.
 	- Check which platform you are on by running `uname -m` from the integrated terminal. (Expect: `x86_64`, `armv7l` and `aarch64`)
 	- Alpine Linux runs on `x86_64` and `aarch64`, check `cat /etc/os-release` shows Alpine as the distro.
-- Use the Remote Explorer to remove the containers. (Note that the current window's container cannot be removed, use a new window instead.)
+5. Use the Remote Explorer to remove the containers. (Note that the current window's container cannot be removed, use a new window instead.)
 
 ### Windows
 
