@@ -1,6 +1,8 @@
+Note that for the servers, you do not need to manually download any server bits.
+
 ### Linux Platforms
 
-Note that you only need to use VS Code with the Remote-Containers extension and Docker to verify the servers. You do not need to manually install or run qemu or the server bits.
+Note that you only need to use VS Code with the Remote-Containers extension and Docker to verify the servers. You do not need to manually install or run qemu.
 
 1. Install VS Code at the exact version (commit) that needs sanity checking.
 2. Install the Remote-Containers extension.
