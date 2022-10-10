@@ -37,6 +37,7 @@ Host localhost
 ```
 
 Where `<username>` can be found by running `whoami /user` on cmd.exe.
+When connecting, the password is the same as the user password (which might be the Active Directory password, but definitely not the login pin).
 
 ### macOS
 
