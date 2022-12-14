@@ -1,12 +1,18 @@
-Note that for the servers, you do not need to manually download any server bits.
-
 ### Linux Platforms
 
-Note that you only need to use VS Code with the Remote-Containers extension and Docker to verify the servers. You do not need to manually install or run qemu.
+> **Note:** You can run this test from either Linux or Windows.
+
+#### Pre-requisites
+
+- Install [Docker Desktop](https://docs.docker.com/engine/install/)
+- Install [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
+
+#### Steps
 
 1. Install VS Code at the exact version (commit) that needs sanity checking.
 2. Install the Remote-Containers extension.
 3. Run the following commands. They register the QEMU hardware emulator and start 5 kinds of containers:
+
 ```
 docker run --rm --privileged hypriot/qemu-register
 docker run -d ubuntu sleep infinity
