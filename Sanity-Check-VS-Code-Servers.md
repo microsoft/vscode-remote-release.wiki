@@ -6,7 +6,7 @@ Note that you only need to use VS Code with the Remote-Containers extension and 
 
 1. Install VS Code at the exact version (commit) that needs sanity checking.
 2. Install the Remote-Containers extension.
-3. Run the following commands. They register the QEMU hardware emulator and start 4 kinds of containers:
+3. Run the following commands. They register the QEMU hardware emulator and start 5 kinds of containers:
 ```
 docker run --rm --privileged hypriot/qemu-register
 docker run -d ubuntu sleep infinity
