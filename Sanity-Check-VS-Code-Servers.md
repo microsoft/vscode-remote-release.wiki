@@ -45,6 +45,8 @@ Host localhost
 Where `<username>` can be found by running `whoami /user` on cmd.exe.
 When connecting, the password is the same as the user password (which might be the Active Directory password, but definitely not the login pin).
 
+Set the undocumented setting `"remote.SSH.force32bitWindows": true` to force a 32-bit VS Code server to be installed on a 64-bit Windows host.
+
 ### macOS
 
 Use the Remote-SSH extension to connect from any client platform to a macOS remote (connecting to `localhost` is ok). To start the SSH server, you just have to enable Remote Login as described [here](https://osxdaily.com/2011/09/30/remote-login-ssh-server-mac-os-x/).
