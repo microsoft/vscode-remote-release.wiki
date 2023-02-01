@@ -16,4 +16,5 @@ The Remote-SSH extension has a setting called `remote.SSH.useLocalServer` which 
 ### Other Suggestions:
 Here are two other useful tips which can help you reset or find errors.
 1.  If you are attempting to "reset" your environment to retry the connection and it seems as though VS Code data is persisting on your remote side, run `Kill Remote Server` on your client side to reset.
-2.  Look at the developer tools by going to `Help` in the menu then selecting `Toggle Developer Tools` from the dropdown. Check for errors here because extension startup or other errors might show up here.
+2. Look at the developer tools by going to `Help` in the menu and then selecting `Toggle Developer Tools` from the dropdown. Check for errors here because extension startup or other errors might show up here.
+3. If your SSH logs end with something like `Got connection 1` and no other error message this might mean a connection was made but the error you are experiencing occurred afterward. If your logs end like this, please check your developer tool logs and include those in the more information section of the issue form. 
