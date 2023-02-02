@@ -14,15 +14,14 @@
 3. Run the following commands. They register the QEMU hardware emulator and start 5 kinds of containers:
 
 ```
-docker run --rm --privileged hypriot/qemu-register
-docker run -d ubuntu sleep infinity
-docker run -d arm32v7/ubuntu /bin/sh -c 'apt update && apt install -y libatomic1 && sleep infinity'
-docker run -d arm64v8/ubuntu sleep infinity
-docker run -d alpine sleep infinity
-docker run -d arm64v8/alpine sleep infinity
-```
+docker run --privileged --rm tonistiigi/binfmt --install all
 
-**Note:** on Linux ARM64 make sure to append `--platform linux/amd64` to each command to make it work.
+docker run -d amd64/ubuntu sleep inf
+docker run -d arm64v8/ubuntu sleep inf
+docker run -d arm32v7/ubuntu /bin/sh -c 'apt update && apt install -y libatomic1 && sleep inf'
+docker run -d amd64/alpine sleep inf
+docker run -d arm64v8/alpine sleep inf
+```
 
 4. Check that you can connect to each of the containers from the Remote Explorer.
 	- Check which platform you are on by running `uname -m` from the integrated terminal. (Expect: `x86_64`, `armv7l` and `aarch64`)
