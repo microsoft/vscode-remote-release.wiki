@@ -7,4 +7,4 @@
 * [Sanity-Check VS Code Servers](https://github.com/microsoft/vscode-remote-release/wiki/Sanity-Check-VS-Code-Servers)
 
 **Remote-SSH troubleshooting**
-* [Debugging Guide](https://github.com/microsoft/vscode-remote-release/wiki/Debugging-for-Remote-SSH)
+* [Remote-SSH troubleshooting](https://github.com/microsoft/vscode-remote-release/wiki/Remote-SSH-troubleshooting)
