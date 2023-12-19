@@ -2,25 +2,31 @@ This document is about troubleshooting and filing issue reports for Remote-SSH. 
 
 Going through these steps before submitting an issue is **required** as it may get address your issue or help us to narrow it down.
 
-### Troubleshooting Steps
-1. Find the log at View > Output > Remote-SSH. Skim it for obvious errors. For example, if ssh reported an error while connecting, and the extension didn't surface it to the VS Code UI, you may notice it in here. Always include the full log when filing an issue.
+## Troubleshooting Steps
+1. **Find the log** at View > Output > Remote-SSH. Skim it for obvious errors. For example, if ssh reported an error while connecting, and the extension didn't surface it to the VS Code UI, you may notice it in here. Always include the full log when filing an issue.
+
     <img width="753" alt="image" src="https://github.com/microsoft/vscode-remote-release/assets/323878/890155fc-89a4-4014-be30-680f3256edf6">
-2. Try running your SSH connection command in your local terminal. First you must find the logs by click on the `View` menu at the very top of your computer screen, then select `Output` from the dropdown, and then select `Remote-SSH` from the output dropdown on the top right of the `Output` window. Next search in your SSH logs for `Running ssh connection command` and copy the command directly after. This is the exact command the extension attempted to use. If you are **unable** to connect to your remote machine from the command line this means you **likely have an issue with your SSH** (for example the config file, authorization, or the command you are trying to run). Please look at SSH help docs to troubleshoot your issue in this case.
-3.  Now try running this command but add `echo "echo hello" |` to the beginning of your SSH command to confirm that we can execute a script on your remote by piping it into SSH
-4.  Try connecting with Remote-SSH with both values of the `remote.SSH.useLocalServer` settings as shown below and see if either of them are successful. If both still fail, evaluate if the failure message is different. If you are submitting an issue please record this observation as we will ask you to include it in your bug submission.
-4.  If `remote.SSH.useExecServer` is enabled on your machine, try disabling it and see if that is successful. If it still fails, evaluate if the failure message is different. If you are submitting an issue please record this observation as we will ask you to include it in your bug submission.
 
-**remote.SSH.useLocalServer - Server Mode for Connecting:**
-The Remote-SSH extension has a setting called `remote.SSH.useLocalServer` which provides two different modes of connecting. The default value is true which is called  `Local Server Mode` and when false it is `Terminal Mode`. This setting by default is disabled on Windows, to enable it on Windows you must enable it directly in your settings.json, not through the settings UI. The two options are described below:
-- `Local Server Mode`: The Remote-SSH extension spawns an SSH process via Node which will then be reused by all VS Code windows connected to that remote. This mode allows for a single, shared Remote-SSH connection.
-- `Terminal Mode`: In this mode, the Remote-SSH extension runs the SSH connection command in a background terminal. This means each VS Code window has it own connection and therefore it is not a shared connection.
+2. Search the log for `Running ssh connection command` and copy the command directly after. This is the exact ssh command that the extension attempted to use. Try running this command in an external terminal to check that you are able to connect to your host. If you are unable to connect to your remote machine from the command line this means you likely have an issue with your SSH configuration.
+3. Now try running this command but add `echo "echo hello" |` to the beginning to confirm that we can execute a script on your remote by piping it into SSH. This is essentially how we run a script over ssh to install the VS Code Server on your remote, and some advanced configurations break this.
+4. Try connecting using both values of the `remote.SSH.useLocalServer` setting. This setting is described in more detail below.
+4. If `remote.SSH.useExecServer` is enabled on your machine, try disabling it and see whether that is successful. This setting is described in more detail below.
 
 
-**remote.SSH.useExecServer - Exec Server Mode for Connecting:**
-The Remote-SSH can establish itself by bootstrapping with a minimal control server before launching the full VS Code server. This enables other functionality such as connecting to Remote - Container and Remote - WSL over SSH. This is gradually being enabled for users.
+### `remote.SSH.useLocalServer` - Connection Mode
 
-### Other Suggestions:
-Here are two other useful tips which can help you reset or find errors.
-1.  If you are attempting to "reset" your environment to retry the connection and it seems as though VS Code data is persisting on your remote side, run `Kill Remote Server` on your client side to reset.
-2. Look at the developer tools by going to `Help` in the menu and then selecting `Toggle Developer Tools` from the dropdown. Check for errors here because extension startup or other errors might show up here.
-3. If your SSH logs end with something like `Got connection 1` and no other error message this might mean a connection was made but the error you are experiencing occurred afterward. If your logs end like this, please check your developer tool logs and include those in the more information section of the issue form. 
+The Remote-SSH extension has a setting called `remote.SSH.useLocalServer` which provides two different modes for connecting. The default value is `true` which is called "Local Server Mode" and when `false` it is "Terminal Mode". This setting by default is disabled on Windows, and to enable it on Windows you **must** enable it directly in your settings.json, not through the settings UI. The two options are described below:
+- `true`: "Local Server Mode": The Remote-SSH extension spawns an SSH process which will then be reused by all VS Code windows connected to that remote.
+- `false`: "Terminal Mode": In this mode, the Remote-SSH extension runs the SSH connection command in a hidden terminal. This means that each VS Code window has its own connection. For example, if you enter a password when connecting, you will have to enter it for each window, or for each time a window reloads.
+
+
+### `remote.SSH.useExecServer` - Exec Server Mode
+
+The Remote-SSH extension can establish itself by bootstrapping with a minimal control server before launching the full VS Code Server. This enables other functionality such as connecting to Dev Containers or WSL over SSH. This is gradually being enabled by default for users.
+
+## Other Suggestions
+1. Run the command "Kill VS Code Server on Host..." from the command palette. This will kill running VS Code Server processes on your remote machine and remove server files from the remote.
+2. If the log implies that the SSH connection was established successfully, use Help > Toggle Developer Tools > Console and check for other errors that may have come from the VS Code window.
+3. Some issues may be caused by the VS Code Server failing to start on your remote, you may find more details in the server log. The location differs depending on the value of `remote.SSH.useExecServer`. It will be printed in the log when starting the server.
+    - `false`: `~/.vscode-server[-insiders]/.<hash>.log`
+    - `true`: `~/.vscode-server[-insiders]/cli/servers/*/log.txt`
