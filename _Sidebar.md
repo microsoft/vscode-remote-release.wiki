@@ -6,5 +6,6 @@
 * [Remote-WSL](https://github.com/microsoft/vscode-remote-release/wiki/Remote-WSL-Smoke-Test)
 * [Sanity-Check VS Code Servers](https://github.com/microsoft/vscode-remote-release/wiki/Sanity-Check-VS-Code-Servers)
 
-**Remote-SSH Help**
-* [Remote-SSH troubleshooting](https://github.com/microsoft/vscode-remote-release/wiki/Remote-SSH-troubleshooting)
+**Help**
+* [Remote-SSH Troubleshooting](https://github.com/microsoft/vscode-remote-release/wiki/Remote-SSH-troubleshooting)
+* [Profiling Remote Processes](https://github.com/microsoft/vscode-remote-release/wiki/Profiling-Remote-Processes)
