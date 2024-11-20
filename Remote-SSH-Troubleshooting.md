@@ -30,6 +30,7 @@ The Remote-SSH extension can establish itself by bootstrapping with a minimal co
 3. Some issues may be caused by the VS Code Server failing to start on your remote, you may find more details in the server log. The location differs depending on the value of `remote.SSH.useExecServer`. It will be printed in the log when starting the server.
     - `false`: `~/.vscode-server[-insiders]/.<hash>.log`
     - `true`: `~/.vscode-server[-insiders]/cli/servers/*/log.txt`
+4. If you think a recent regression was introduced to VS Code core, using the [vscode-bisect](https://github.com/microsoft/vscode-bisect) tool to narrow down the specific version is very helpful in a bug report.
 
 ## Performance Issues
 If you are seeing issues involving processes using high CPU/RAM on your _local_ machine, see the [Performance Issues wiki page](https://github.com/microsoft/vscode/wiki/Performance-Issues) on the vscode repo.
