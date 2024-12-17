@@ -43,4 +43,10 @@ If the issue is with the VS Code Server process (`server-main.js`) you can follo
 
 ## Native Extension Host Crashes
 
-Please see https://github.com/microsoft/vscode/wiki/Native-Crash-Issues#remote-extension-host-crashes
+If it appears through logs that the remote extension host process is exiting unexpected, it may be helpful to capture a coredump and include that in an issue.  An example error with signal `SIGSEGV` is shown below.
+
+```
+2024-01-01 12:00:00.000 [info] [<unknown>][111a1aa1][ExtensionHostConnection] <12345> Extension Host Process exited with code: null, signal: SIGSEGV.
+```
+
+Please see https://github.com/microsoft/vscode/wiki/Native-Crash-Issues#remote-extension-host-crashes for more information.
