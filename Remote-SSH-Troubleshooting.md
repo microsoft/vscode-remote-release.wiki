@@ -54,3 +54,7 @@ If it appears through logs that the remote extension host process is exiting une
 ```
 
 Please see https://github.com/microsoft/vscode/wiki/Native-Crash-Issues#remote-extension-host-crashes for more information.
+
+## Filing a bug
+
+Still have questions after reading this wiki, or think you're hitting a bug in the extension.  Please use [this issue template](https://github.com/microsoft/vscode-remote-release/issues/new?template=a_remote_ssh_bug_form.yml) to open an issue on this repo.
