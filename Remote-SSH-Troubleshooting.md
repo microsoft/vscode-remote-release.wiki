@@ -2,7 +2,7 @@ This document is about troubleshooting and filing issue reports for Remote-SSH.
 
 **To learn more about Remote - SSH, see the [documentation on `code.visualstudio.com`](https://code.visualstudio.com/docs/remote/remote-overview).**
 
-**Please also see the SSH [Tips & Tricks](https://code.visualstudio.com/docs/remote/troubleshooting#_ssh-tips) for many common workarounds and configuration tips.
+**Please also see the SSH [Tips & Tricks](https://code.visualstudio.com/docs/remote/troubleshooting#_ssh-tips) for many common workarounds and configuration tips.**
 
 Going through these steps before submitting an issue is **required** as it may get address your issue or help us to narrow it down.
 
