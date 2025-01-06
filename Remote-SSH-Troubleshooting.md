@@ -7,7 +7,7 @@ This document is about troubleshooting and filing issue reports for Remote-SSH.
 Going through these steps before submitting an issue is **required** as it may get address your issue or help us to narrow it down.
 
 ## Troubleshooting Steps
-1. **Find the log** at View > Output > Remote-SSH. Skim it for obvious errors. For example, if ssh reported an error while connecting, and the extension didn't surface it to the VS Code UI, you may notice it in here. Always include the full log when filing an issue.
+1. **Find the log** at View > Output > Remote-SSH. Skim it for obvious errors. For example, if ssh reported an error while connecting, and the extension didn't surface it to the VS Code UI, you may notice it in here. **Always include this full log when filing an issue.**
 
     <img width="753" alt="image" src="https://github.com/microsoft/vscode-remote-release/assets/323878/890155fc-89a4-4014-be30-680f3256edf6">
 
